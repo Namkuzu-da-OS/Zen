@@ -78,7 +78,7 @@ Notes: Additional context
 ### Start Development Session
 ```bash
 # Navigate to project
-cd C:\Users\Iccanui\Documents\Projects\Zen
+cd <your Zen clone>
 
 # Activate Conda environment (once created)
 conda activate zen-web
